@@ -1,14 +1,5 @@
 [
   {
-    "source": "greenhouse",
-    "company": "inthepocket",
-    "title": "Mobile Engineer (Flutter)",
-    "location": "Belgium",
-    "url": "https://job-boards.greenhouse.io/inthepocket/jobs/8232526",
-    "posted_date": "2026-10-09T10:59:27-04:00",
-    "job_id": "8232526"
-  },
-  {
     "source": "lever",
     "company": "idt",
     "title": "Intern Flutter Engineer (Calling App, TMT)",
@@ -16,6 +7,15 @@
     "url": "https://jobs.lever.co/idt/86fa73a0-175c-497d-897b-53981ab699dc",
     "posted_date": "1796380145988",
     "job_id": "86fa73a0-175c-497d-897b-53981ab699dc"
+  },
+  {
+    "source": "lever",
+    "company": "idt",
+    "title": "Senior Flutter Engineer TMT",
+    "location": "Warsaw",
+    "url": "https://jobs.lever.co/idt/920e2a25-cb86-4a64-8f47-723b62d1af0a",
+    "posted_date": "1796735054529",
+    "job_id": "920e2a25-cb86-4a64-8f47-723b62d1af0a"
   },
   {
     "source": "lever",
