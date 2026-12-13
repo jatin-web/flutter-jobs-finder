@@ -28,6 +28,15 @@
   },
   {
     "source": "adzuna",
+    "company": "PlaySimple Games",
+    "title": "Software Engineer (Flutter)",
+    "location": "Agram, Bangalore",
+    "url": "https://www.adzuna.in/details/5999002385?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-11T10:27:44Z",
+    "job_id": "5999002385"
+  },
+  {
+    "source": "adzuna",
     "company": "Brillio",
     "title": "Senior Lead Engineer - R01573821",
     "location": "Bangalore, Karnataka",
@@ -118,24 +127,6 @@
   },
   {
     "source": "adzuna",
-    "company": "Accenture",
-    "title": "Custom Software Engineer",
-    "location": "India",
-    "url": "https://www.adzuna.in/details/5986477184?utm_medium=api&utm_source=7559f673",
-    "posted_date": "2026-12-02T22:21:23Z",
-    "job_id": "5986477184"
-  },
-  {
-    "source": "adzuna",
-    "company": "Kaapro Management Solutions",
-    "title": "Mobile Developer (Android Native/Flutter)",
-    "location": "Navi Mumbai, Maharashtra",
-    "url": "https://www.adzuna.in/details/5981957584?utm_medium=api&utm_source=7559f673",
-    "posted_date": "2026-11-28T22:42:39Z",
-    "job_id": "5981957584"
-  },
-  {
-    "source": "adzuna",
     "company": "Bosch Group",
     "title": "Senior Developer - Flutter",
     "location": "Coimbatore, Tamil Nadu",
@@ -214,14 +205,5 @@
     "url": "https://www.adzuna.in/details/5966845524?utm_medium=api&utm_source=7559f673",
     "posted_date": "2026-11-15T18:39:34Z",
     "job_id": "5966845524"
-  },
-  {
-    "source": "adzuna",
-    "company": "Scapia",
-    "title": "Flutter Developer",
-    "location": "Bangalore, Karnataka",
-    "url": "https://www.adzuna.in/details/5964475409?utm_medium=api&utm_source=7559f673",
-    "posted_date": "2026-11-13T18:12:51Z",
-    "job_id": "5964475409"
   }
 ]
