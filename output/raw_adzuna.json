@@ -1,1 +1,236 @@
-[]
+[
+  {
+    "source": "adzuna",
+    "company": "EXL",
+    "title": "Senior Full Stack Engineer",
+    "location": "India",
+    "url": "https://www.adzuna.in/details/6018593532?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-23T22:30:36Z",
+    "job_id": "6018593532"
+  },
+  {
+    "source": "adzuna",
+    "company": "Botmakers Pvt Ltd",
+    "title": "Flutter Developer Intern (Android Developer)",
+    "location": "Yerwada, Pune",
+    "url": "https://www.adzuna.in/details/6018541577?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-23T21:03:57Z",
+    "job_id": "6018541577"
+  },
+  {
+    "source": "adzuna",
+    "company": "Inclusive Hiring By Marching Sheep",
+    "title": "Enterprise Architect (Node, Nest, React, Next & Flutter)",
+    "location": "M A Marg, Mumbai",
+    "url": "https://www.adzuna.in/details/6017416141?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-23T01:12:34Z",
+    "job_id": "6017416141"
+  },
+  {
+    "source": "adzuna",
+    "company": "Welocity",
+    "title": "Senior Flutter Developer",
+    "location": "Bazargate, Mumbai",
+    "url": "https://www.adzuna.in/details/6016622828?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-22T10:42:08Z",
+    "job_id": "6016622828"
+  },
+  {
+    "source": "adzuna",
+    "company": "Welocity",
+    "title": "Senior Flutter Developer",
+    "location": "Bannerghatta Road, Bangalore",
+    "url": "https://www.adzuna.in/details/6016622830?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-22T10:42:08Z",
+    "job_id": "6016622830"
+  },
+  {
+    "source": "adzuna",
+    "company": "Welocity",
+    "title": "Senior Flutter Developer",
+    "location": "Yerwada, Pune",
+    "url": "https://www.adzuna.in/details/6016622827?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-22T10:42:08Z",
+    "job_id": "6016622827"
+  },
+  {
+    "source": "adzuna",
+    "company": "Welocity",
+    "title": "Senior Flutter Developer",
+    "location": "Hussainialam, Hyderabad",
+    "url": "https://www.adzuna.in/details/6016622824?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-22T10:42:08Z",
+    "job_id": "6016622824"
+  },
+  {
+    "source": "adzuna",
+    "company": "Welocity",
+    "title": "Senior Flutter Developer",
+    "location": "Tondiarpet Fort St George, Chennai",
+    "url": "https://www.adzuna.in/details/6016622826?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-22T10:42:08Z",
+    "job_id": "6016622826"
+  },
+  {
+    "source": "adzuna",
+    "company": "Patch Infotech",
+    "title": "Flutter engineer",
+    "location": "Mumbai, Maharashtra",
+    "url": "https://www.adzuna.in/details/6012385938?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-20T18:52:33Z",
+    "job_id": "6012385938"
+  },
+  {
+    "source": "adzuna",
+    "company": "DBTECH",
+    "title": "Flutter Developer",
+    "location": "Indore, Madhya Pradesh",
+    "url": "https://www.adzuna.in/details/6005790649?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-16T09:43:29Z",
+    "job_id": "6005790649"
+  },
+  {
+    "source": "adzuna",
+    "company": "Craft My Plate",
+    "title": "QA Engineer",
+    "location": "Hyderabad, Telangana",
+    "url": "https://www.adzuna.in/details/6005084835?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-15T18:50:20Z",
+    "job_id": "6005084835"
+  },
+  {
+    "source": "adzuna",
+    "company": "Wama Technology",
+    "title": "Senior Mobile App Developer \u00e2\u0080\u0093 Flutter, iOS & Android (5 Yrs)",
+    "location": "Worli, Mumbai",
+    "url": "https://www.adzuna.in/details/6001244778?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-12T18:50:46Z",
+    "job_id": "6001244778"
+  },
+  {
+    "source": "adzuna",
+    "company": "PlaySimple Games",
+    "title": "Software Engineer (Flutter)",
+    "location": "Agram, Bangalore",
+    "url": "https://www.adzuna.in/details/5999002385?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-11T10:27:44Z",
+    "job_id": "5999002385"
+  },
+  {
+    "source": "adzuna",
+    "company": "Brillio",
+    "title": "Senior Lead Engineer - R01573821",
+    "location": "Bangalore, Karnataka",
+    "url": "https://www.adzuna.in/details/5998143281?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-10T22:29:55Z",
+    "job_id": "5998143281"
+  },
+  {
+    "source": "adzuna",
+    "company": "McAfee, Inc.",
+    "title": "Full Stack Lead Engineer - Bangalore",
+    "location": "Bangalore, Karnataka",
+    "url": "https://www.adzuna.in/details/5997132965?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-10T12:45:52Z",
+    "job_id": "5997132965"
+  },
+  {
+    "source": "adzuna",
+    "company": "100Ms",
+    "title": "Product Engineer \u2013 Live Video(100ms.live)",
+    "location": "Bangalore, Karnataka",
+    "url": "https://www.adzuna.in/details/5994803614?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-08T22:28:25Z",
+    "job_id": "5994803614"
+  },
+  {
+    "source": "adzuna",
+    "company": "LLOYDS METALS AND ENERGY LIMITED",
+    "title": "Fullstack Developer",
+    "location": "India",
+    "url": "https://www.adzuna.in/details/5994593779?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-08T18:48:19Z",
+    "job_id": "5994593779"
+  },
+  {
+    "source": "adzuna",
+    "company": "Byepo Technologies",
+    "title": "Senior Mobile Developer \u2013 Flutter",
+    "location": "Chennai, Tamil Nadu",
+    "url": "https://www.adzuna.in/details/5994548501?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-08T18:22:13Z",
+    "job_id": "5994548501"
+  },
+  {
+    "source": "adzuna",
+    "company": "Happening Design Studio Pvt Ltd",
+    "title": "Application Architect",
+    "location": "Aperl, Hyderabad",
+    "url": "https://www.adzuna.in/details/5993599112?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-08T00:54:31Z",
+    "job_id": "5993599112"
+  },
+  {
+    "source": "adzuna",
+    "company": "Unisys",
+    "title": "Technical Mobile Application Architect - Flutter",
+    "location": "India",
+    "url": "https://www.adzuna.in/details/5988299728?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-03T22:33:39Z",
+    "job_id": "5988299728"
+  },
+  {
+    "source": "adzuna",
+    "company": "NetWeb Software",
+    "title": "Software Engineer-Flutter",
+    "location": "Sevasi, Vadodara",
+    "url": "https://www.adzuna.in/details/5988184099?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-03T20:51:24Z",
+    "job_id": "5988184099"
+  },
+  {
+    "source": "adzuna",
+    "company": "Knooviq Industries PvtLtd",
+    "title": "Senior Flutter Developer",
+    "location": "India",
+    "url": "https://www.adzuna.in/details/5987983625?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-03T18:46:36Z",
+    "job_id": "5987983625"
+  },
+  {
+    "source": "adzuna",
+    "company": "Bosch Group",
+    "title": "Senior Developer - Flutter",
+    "location": "Coimbatore, Tamil Nadu",
+    "url": "https://www.adzuna.in/details/5981065043?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-11-28T01:06:58Z",
+    "job_id": "5981065043"
+  },
+  {
+    "source": "adzuna",
+    "company": "RentOk",
+    "title": "Flutter Developer Intern",
+    "location": "Gurgaon, Haryana",
+    "url": "https://www.adzuna.in/details/5980895238?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-11-27T22:10:09Z",
+    "job_id": "5980895238"
+  },
+  {
+    "source": "adzuna",
+    "company": "Customertimes",
+    "title": "JR-232247 Flutter Developer Middle",
+    "location": "Bangalore, Karnataka",
+    "url": "https://www.adzuna.in/details/5978298730?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-11-25T18:16:00Z",
+    "job_id": "5978298730"
+  },
+  {
+    "source": "adzuna",
+    "company": "Wipro",
+    "title": "Mobile flutter developer",
+    "location": "India",
+    "url": "https://www.adzuna.in/details/5977109753?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-11-24T18:21:12Z",
+    "job_id": "5977109753"
+  }
+]
