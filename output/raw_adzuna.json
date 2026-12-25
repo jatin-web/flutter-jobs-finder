@@ -1,6 +1,15 @@
 [
   {
     "source": "adzuna",
+    "company": "MyCareernet",
+    "title": "Frontend - Flutter_107422",
+    "location": "Bangalore, Karnataka",
+    "url": "https://www.adzuna.in/details/6021128939?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-12-26T02:29:07Z",
+    "job_id": "6021128939"
+  },
+  {
+    "source": "adzuna",
     "company": "Sonata Software",
     "title": "Flutter Developer",
     "location": "Pune, Maharashtra",
@@ -208,12 +217,12 @@
   },
   {
     "source": "adzuna",
-    "company": "Bosch Group",
-    "title": "Senior Developer - Flutter",
-    "location": "Coimbatore, Tamil Nadu",
-    "url": "https://www.adzuna.in/details/5981065043?utm_medium=api&utm_source=7559f673",
-    "posted_date": "2026-11-28T01:06:58Z",
-    "job_id": "5981065043"
+    "company": "Kaapro Management Solutions",
+    "title": "Mobile Developer (Android Native/Flutter)",
+    "location": "Navi Mumbai, Maharashtra",
+    "url": "https://www.adzuna.in/details/5981957584?utm_medium=api&utm_source=7559f673",
+    "posted_date": "2026-11-28T22:42:39Z",
+    "job_id": "5981957584"
   },
   {
     "source": "adzuna",
@@ -223,14 +232,5 @@
     "url": "https://www.adzuna.in/details/5980895238?utm_medium=api&utm_source=7559f673",
     "posted_date": "2026-11-27T22:10:09Z",
     "job_id": "5980895238"
-  },
-  {
-    "source": "adzuna",
-    "company": "Customertimes",
-    "title": "JR-232247 Flutter Developer Middle",
-    "location": "Bangalore, Karnataka",
-    "url": "https://www.adzuna.in/details/5978298730?utm_medium=api&utm_source=7559f673",
-    "posted_date": "2026-11-25T18:16:00Z",
-    "job_id": "5978298730"
   }
 ]
